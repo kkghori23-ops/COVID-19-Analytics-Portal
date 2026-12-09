@@ -1,0 +1,71 @@
+COVID-19 DATASET - EXPLORATORY DATA ANALYSIS REPORT
+============================================================
+
+DATASET OVERVIEW
+Total records: 1,048,575
+Original columns: 21
+Confirmed cases: 391,979
+All records with a death date: 76,942
+Confirmed cases with a death date: 54,236
+Confirmed-case death proportion: 13.84%
+Average confirmed-case age: 45.19
+Median confirmed-case age: 44.00
+Confirmed hospitalized: 111,292
+Confirmed outpatient: 280,687
+
+RECOVERIES
+Not available: this dataset has no recovery-status field. Do not treat patients without a death date as recovered.
+
+MISSING VALUES AFTER CLEANING
+USMER                        0
+MEDICAL_UNIT                 0
+SEX                          0
+PATIENT_TYPE                 0
+DATE_DIED                    0
+INTUBED                 855869
+PNEUMONIA                16003
+AGE                          0
+PREGNANT                527265
+DIABETES                  3338
+COPD                      3003
+ASTHMA                    2979
+INMSUPR                   3404
+HIPERTENSION              3104
+OTHER_DISEASE             5045
+CARDIOVASCULAR            3076
+OBESITY                   3032
+RENAL_CHRONIC             3006
+TOBACCO                   3220
+CLASIFFICATION_FINAL         0
+ICU                     856032
+DIED                         0
+DATE_DIED_PARSED        971633
+CONFIRMED_CASE               0
+CONFIRMED_DEATH              0
+
+HEALTH CONDITION COUNTS (YES = 1, CONFIRMED CASES)
+PNEUMONIA: 86,041
+DIABETES: 62,114
+COPD: 6,131
+ASTHMA: 10,412
+HIPERTENSION: 76,727
+OBESITY: 72,774
+CARDIOVASCULAR: 8,506
+RENAL_CHRONIC: 7,952
+TOBACCO: 28,747
+
+FIVE OR MORE INSIGHTS
+1. The dataset contains 1,048,575 records and 21 columns in the original dataset.
+2. There are 391,979 confirmed cases (classification values 1, 2 or 3).
+3. There are 54,236 recorded deaths among confirmed cases. The confirmed-case death proportion in this dataset is 13.84%.
+4. The average age among confirmed cases is 45.2 years and the median age is 44.0 years.
+5. Among confirmed cases, 111,292 are coded as hospitalized and 280,687 as outpatient.
+6. The dataset includes coded health-condition fields such as pneumonia, diabetes, hypertension and obesity; their counts are shown in chart 5.
+7. Recovery totals cannot be determined because there is no recovery-status column. A missing death date does not prove that a patient recovered.
+
+FILES CREATED
+Cleaned copy: covid_eda_output/covid19_cleaned_copy.csv
+Charts: 01_confirmed_vs_other.png through 05_health_conditions.png
+
+IMPORTANT NOTE
+The original CSV was read only. All cleaning was performed on a copy.
