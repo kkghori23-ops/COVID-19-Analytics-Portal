@@ -220,7 +220,7 @@ if selected_section == "Overview":
 
     st.dataframe(
         df.head(10),
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -549,7 +549,7 @@ if selected_section == "Age Analysis":
 
     st.plotly_chart(
         fig,
-        # use_container_width=True
+        # width="stretch"
         width="stretch"
     )
 
@@ -581,7 +581,7 @@ if selected_section == "Age Analysis":
 
 #     st.plotly_chart(
 #         fig,
-#         use_container_width=True
+#         width="stretch"
 #         # width="stretch"
 #     )
 
@@ -619,7 +619,7 @@ if selected_section == "Age Analysis":
 
     st.plotly_chart(
         fig, 
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -667,7 +667,7 @@ if selected_section == "Gender Analysis":
 
     st.plotly_chart(
         fig, 
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -690,7 +690,7 @@ if selected_section == "Gender Analysis":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -733,7 +733,7 @@ if selected_section == "Gender Analysis":
 
     st.plotly_chart(
         fig, 
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -757,7 +757,7 @@ if selected_section == "Gender Analysis":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -807,7 +807,7 @@ if selected_section == "Death Analysis":
 
     st.plotly_chart(
         fig, 
-        use_container_width=True
+        width="stretch"
     )
 
 
@@ -829,7 +829,7 @@ if selected_section == "Death Analysis":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -871,7 +871,7 @@ if selected_section == "Death Analysis":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -926,7 +926,7 @@ if selected_section == "Death Analysis":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -961,7 +961,7 @@ if selected_section == "Death Analysis":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -993,7 +993,7 @@ if selected_section == "Death Analysis":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -1047,7 +1047,7 @@ if selected_section == "Health Conditions":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -1090,7 +1090,7 @@ if selected_section == "Health Conditions":
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
         # width="stretch"
     )
 
@@ -1127,7 +1127,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1167,7 +1167,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1198,7 +1198,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1229,7 +1229,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1261,7 +1261,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1297,7 +1297,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1330,7 +1330,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1366,7 +1366,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1401,7 +1401,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1436,7 +1436,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1471,7 +1471,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1507,7 +1507,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1548,7 +1548,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1583,7 +1583,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1619,7 +1619,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1654,7 +1654,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1689,7 +1689,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1730,7 +1730,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
     # width="stretch"
 )
 
@@ -1773,7 +1773,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -1816,7 +1816,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -1857,7 +1857,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -1903,7 +1903,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -1943,7 +1943,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -1992,7 +1992,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2034,7 +2034,7 @@ st.metric(
 # Display Filtered Dataset
 st.dataframe(
     filtered_df.head(10),
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2077,7 +2077,7 @@ st.metric(
 # Display Filtered Data
 st.dataframe(
     filtered_df.head(10),
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2113,7 +2113,7 @@ st.metric(
 # Display Filtered Data
 st.dataframe(
     filtered_df.head(10),
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2155,7 +2155,7 @@ st.metric(
 # Display Filtered Data
 st.dataframe(
     filtered_df.head(10),
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2264,7 +2264,7 @@ fig = px.pie(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2296,7 +2296,7 @@ fig = px.pie(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2327,7 +2327,7 @@ fig = px.pie(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2367,7 +2367,7 @@ fig.update_layout(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2415,7 +2415,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2459,7 +2459,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2506,7 +2506,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2560,7 +2560,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2621,7 +2621,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -2707,7 +2707,7 @@ if report_path.exists():
 
     st.dataframe(
         report_df,
-        use_container_width=True
+        width="stretch"
     )
 
 else:
@@ -2743,7 +2743,7 @@ if confusion_matrix_path.exists():
     st.image(
         str(confusion_matrix_path),
         caption="COVID-19 Model Confusion Matrix",
-        use_container_width=True
+        width="stretch"
     )
 
 else:
@@ -2796,7 +2796,7 @@ fig = px.bar(
 
 st.plotly_chart(
     fig,
-    use_container_width=True
+    width="stretch"
 )
 
 st.info(
@@ -2840,7 +2840,7 @@ if predictions_path.exists():
 
     st.dataframe(
         predictions_df.head(20),
-        use_container_width=True
+        width="stretch"
     )
 
     st.metric(
@@ -2895,7 +2895,7 @@ if "Predicted Result" in predictions_df.columns:
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
 else:
@@ -2939,7 +2939,7 @@ else:
 
 #     st.plotly_chart(
 #         fig,
-#        # use_container_width=True
+#        # width="stretch"
 #     )
 
 # else:
@@ -2988,7 +2988,7 @@ if "Predicted Result" in predictions_df.columns:
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
 else:
@@ -3031,7 +3031,7 @@ else:
 
 #     st.plotly_chart(
 #         fig,
-#        use_container_width=True
+#        width="stretch"
 #     )
 
 # else:
@@ -3327,7 +3327,7 @@ missing_df = pd.DataFrame({
 
 st.dataframe(
     missing_df,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -3359,7 +3359,7 @@ if not missing_data.empty:
 
     st.plotly_chart(
         fig,
-        use_container_width=True
+        width="stretch"
     )
 
 else:
@@ -3380,7 +3380,7 @@ st.subheader("Numerical Columns Statistics")
 
 st.dataframe(
     summary_df,
-    use_container_width=True
+    width="stretch"
 )
 
 # Display Column Information
@@ -3394,7 +3394,7 @@ column_info = pd.DataFrame({
 
 st.dataframe(
     column_info,
-    use_container_width=True
+    width="stretch"
 )
 
 
@@ -3613,7 +3613,7 @@ if st.button("Search Patients"):
 
     st.dataframe(
         search_results.head(50),
-        use_container_width=True
+        width="stretch"
     )
 
     if len(search_results) == 0:
@@ -3773,7 +3773,7 @@ st.success(
 # # Display Project Information
 # st.dataframe(
 #     project_df,
-#     use_container_width=True
+#     width="stretch"
 # ,
 #     hide_index=True
 # )
@@ -3805,7 +3805,7 @@ project_df = pd.DataFrame(
 # Display Project Information
 st.dataframe(
     project_df,
-    use_container_width=True,
+    width="stretch",
     hide_index=True
 )
 
@@ -4359,7 +4359,7 @@ if missing_df.empty:
 else:
     st.dataframe(
         missing_df,
-        use_container_width=True
+        width="stretch"
     )
 
     st.metric(
@@ -4385,7 +4385,7 @@ numeric_summary = df.describe()
 
 st.dataframe(
     numeric_summary,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Statistical summary generated successfully!")
@@ -4409,7 +4409,7 @@ column_info = pd.DataFrame({
 
 st.dataframe(
     column_info,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Dataset column information displayed successfully!")
@@ -4489,7 +4489,7 @@ else:
 
 # st.dataframe(
 #     gender_summary,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_gender = px.pie(
@@ -4502,7 +4502,7 @@ else:
 
 # st.plotly_chart(
 #     fig_gender,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # st.success("Gender distribution displayed successfully!")
@@ -4536,7 +4536,7 @@ gender_summary = pd.DataFrame({
 
 st.dataframe(
     gender_summary,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_gender = px.pie(
@@ -4549,7 +4549,7 @@ fig_gender = px.pie(
 
 st.plotly_chart(
     fig_gender,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Gender distribution displayed successfully!")
@@ -4581,7 +4581,7 @@ death_summary = pd.DataFrame({
 
 st.dataframe(
     death_summary,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_death = px.pie(
@@ -4594,7 +4594,7 @@ fig_death = px.pie(
 
 st.plotly_chart(
     fig_death,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Death status distribution displayed successfully!")
@@ -4620,7 +4620,7 @@ patient_type_summary = pd.DataFrame({
 
 st.dataframe(
     patient_type_summary,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_patient_type = px.bar(
@@ -4633,7 +4633,7 @@ fig_patient_type = px.bar(
 
 st.plotly_chart(
     fig_patient_type,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Patient type distribution displayed successfully!")
@@ -4656,7 +4656,7 @@ age_group_summary = pd.DataFrame({
 
 st.dataframe(
     age_group_summary,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_age_group = px.bar(
@@ -4669,7 +4669,7 @@ fig_age_group = px.bar(
 
 st.plotly_chart(
     fig_age_group,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Age group distribution displayed successfully!")
@@ -4692,7 +4692,7 @@ st.success("Age group distribution displayed successfully!")
 
 # st.dataframe(
 #     age_group_summary,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_age_group = px.bar(
@@ -4705,11 +4705,11 @@ st.success("Age group distribution displayed successfully!")
 
 # # st.plotly_chart(
 # #     fig_age_group,
-#     use_container_width=True
+#     width="stretch"
 # # )
 # st.plotly_chart(
 #     fig_age_group,
-#     use_container_width=True
+#     width="stretch"
 # ,
 #     key="age_group_chart"
 # )
@@ -4736,7 +4736,7 @@ age_group_summary = pd.DataFrame({
 # Display DataFrame
 st.dataframe(
     age_group_summary,
-    use_container_width=True
+    width="stretch"
 )
 
 # Create Bar Chart
@@ -4751,7 +4751,7 @@ fig_age_group = px.bar(
 # Display Bar Chart
 st.plotly_chart(
     fig_age_group,
-    use_container_width=True,
+    width="stretch",
     key="age_group_chart"
 )
 
@@ -4774,7 +4774,7 @@ st.subheader("Age Group Death Summary")
 
 st.dataframe(
     age_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_age_death = px.bar(
@@ -4790,7 +4790,7 @@ fig_age_death = px.bar(
 
 st.plotly_chart(
     fig_age_death,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Age group death analysis completed!")
@@ -4814,7 +4814,7 @@ st.success("Age group death analysis completed!")
 
 # st.dataframe(
 #     gender_death,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_gender_death = px.bar(
@@ -4830,7 +4830,7 @@ st.success("Age group death analysis completed!")
 
 # st.plotly_chart(
 #     fig_gender_death,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # st.success("Gender death analysis completed!")
@@ -4858,7 +4858,7 @@ st.subheader("Gender Death Summary")
 
 st.dataframe(
     gender_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_gender_death = px.bar(
@@ -4874,7 +4874,7 @@ fig_gender_death = px.bar(
 
 st.plotly_chart(
     fig_gender_death,
-    use_container_width=True
+    width="stretch"
 )
 
 st.success("Gender death analysis completed!")
@@ -4901,7 +4901,7 @@ st.subheader("Patient Type Death Summary")
 
 st.dataframe(
     patient_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_patient_death = px.bar(
@@ -4917,7 +4917,7 @@ fig_patient_death = px.bar(
 
 st.plotly_chart(
     fig_patient_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="patient_type_death_chart"
 )
@@ -4953,7 +4953,7 @@ st.subheader("Diabetes Death Summary")
 
 st.dataframe(
     diabetes_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_diabetes_death = px.bar(
@@ -4969,7 +4969,7 @@ fig_diabetes_death = px.bar(
 
 st.plotly_chart(
     fig_diabetes_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="diabetes_death_chart"
 )
@@ -5009,7 +5009,7 @@ st.subheader("Hypertension Death Summary")
 
 st.dataframe(
     hypertension_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_hypertension_death = px.bar(
@@ -5024,7 +5024,7 @@ fig_hypertension_death = px.bar(
 
 st.plotly_chart(
     fig_hypertension_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="hypertension_death_chart"
 )
@@ -5062,7 +5062,7 @@ st.subheader("Obesity Death Summary")
 
 st.dataframe(
     obesity_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_obesity_death = px.bar(
@@ -5077,7 +5077,7 @@ fig_obesity_death = px.bar(
 
 st.plotly_chart(
     fig_obesity_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="obesity_death_chart"
 )
@@ -5116,7 +5116,7 @@ st.subheader("Pneumonia Death Summary")
 
 st.dataframe(
     pneumonia_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_pneumonia_death = px.bar(
@@ -5131,7 +5131,7 @@ fig_pneumonia_death = px.bar(
 
 st.plotly_chart(
     fig_pneumonia_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="pneumonia_death_chart"
 )
@@ -5168,7 +5168,7 @@ st.subheader("Asthma Death Summary")
 
 st.dataframe(
     asthma_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_asthma_death = px.bar(
@@ -5183,7 +5183,7 @@ fig_asthma_death = px.bar(
 
 st.plotly_chart(
     fig_asthma_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="asthma_death_chart"
 )
@@ -5220,7 +5220,7 @@ st.subheader("COPD Death Summary")
 
 st.dataframe(
     copd_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_copd_death = px.bar(
@@ -5235,7 +5235,7 @@ fig_copd_death = px.bar(
 
 st.plotly_chart(
     fig_copd_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="copd_death_chart"
 )
@@ -5272,7 +5272,7 @@ st.subheader("Tobacco Death Summary")
 
 st.dataframe(
     tobacco_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_tobacco_death = px.bar(
@@ -5287,7 +5287,7 @@ fig_tobacco_death = px.bar(
 
 st.plotly_chart(
     fig_tobacco_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="tobacco_death_chart"
 )
@@ -5326,7 +5326,7 @@ st.subheader("Cardiovascular Death Summary")
 
 st.dataframe(
     cardio_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_cardio_death = px.bar(
@@ -5341,7 +5341,7 @@ fig_cardio_death = px.bar(
 
 st.plotly_chart(
     fig_cardio_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="cardiovascular_death_chart"
 )
@@ -5379,7 +5379,7 @@ st.subheader("Kidney Disease Death Summary")
 
 st.dataframe(
     renal_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_renal_death = px.bar(
@@ -5394,7 +5394,7 @@ fig_renal_death = px.bar(
 
 st.plotly_chart(
     fig_renal_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="renal_death_chart"
 )
@@ -5433,7 +5433,7 @@ st.subheader("Other Disease Death Summary")
 
 st.dataframe(
     other_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_other_death = px.bar(
@@ -5448,7 +5448,7 @@ fig_other_death = px.bar(
 
 st.plotly_chart(
     fig_other_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="other_disease_death_chart"
 )
@@ -5485,7 +5485,7 @@ st.subheader("ICU Death Summary")
 
 st.dataframe(
     icu_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_icu_death = px.bar(
@@ -5500,7 +5500,7 @@ fig_icu_death = px.bar(
 
 st.plotly_chart(
     fig_icu_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="icu_death_chart"
 )
@@ -5525,7 +5525,7 @@ st.subheader("Medical Unit Death Summary")
 
 st.dataframe(
     medical_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_medical_death = px.bar(
@@ -5541,7 +5541,7 @@ fig_medical_death = px.bar(
 
 st.plotly_chart(
     fig_medical_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="medical_unit_death_chart"
 )
@@ -5566,7 +5566,7 @@ st.subheader("Age Group Death Rate (%)")
 
 st.dataframe(
     age_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_age_death_rate = px.bar(
@@ -5584,7 +5584,7 @@ fig_age_death_rate = px.bar(
 
 st.plotly_chart(
     fig_age_death_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="age_death_rate_chart"
 )
@@ -5610,7 +5610,7 @@ st.success("Age group death rate analysis completed!")
 
 # st.dataframe(
 #     gender_death_rate.round(2),
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_gender_death_rate = px.bar(
@@ -5628,7 +5628,7 @@ st.success("Age group death rate analysis completed!")
 
 # st.plotly_chart(
 #     fig_gender_death_rate,
-#     use_container_width=True
+#     width="stretch"
 # ,
 #     key="gender_death_rate_chart"
 # )
@@ -5661,7 +5661,7 @@ st.subheader("Gender Death Rate Summary")
 
 st.dataframe(
     gender_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_gender_death_rate = px.bar(
@@ -5679,7 +5679,7 @@ fig_gender_death_rate = px.bar(
 
 st.plotly_chart(
     fig_gender_death_rate,
-    use_container_width=True,
+    width="stretch",
     key="gender_death_rate_chart"
 )
 
@@ -5713,7 +5713,7 @@ st.subheader("Patient Type Death Rate Summary")
 
 st.dataframe(
     patient_type_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_patient_type_death_rate = px.bar(
@@ -5731,7 +5731,7 @@ fig_patient_type_death_rate = px.bar(
 
 st.plotly_chart(
     fig_patient_type_death_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="patient_type_death_rate_chart"
 )
@@ -5771,7 +5771,7 @@ st.subheader("Diabetes Death Rate Summary")
 
 st.dataframe(
     diabetes_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_diabetes_rate = px.bar(
@@ -5788,7 +5788,7 @@ fig_diabetes_rate = px.bar(
 
 st.plotly_chart(
     fig_diabetes_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="diabetes_death_rate_chart"
 )
@@ -5829,7 +5829,7 @@ st.subheader("Hypertension Death Rate Summary")
 
 st.dataframe(
     hypertension_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_hypertension_rate = px.bar(
@@ -5846,7 +5846,7 @@ fig_hypertension_rate = px.bar(
 
 st.plotly_chart(
     fig_hypertension_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="hypertension_death_rate_chart"
 )
@@ -5888,7 +5888,7 @@ st.subheader("Obesity Death Rate Summary")
 
 st.dataframe(
     obesity_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_obesity_rate = px.bar(
@@ -5905,7 +5905,7 @@ fig_obesity_rate = px.bar(
 
 st.plotly_chart(
     fig_obesity_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="obesity_death_rate_chart"
 )
@@ -5948,7 +5948,7 @@ st.subheader("Pneumonia Death Rate Summary")
 
 st.dataframe(
     pneumonia_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_pneumonia_rate = px.bar(
@@ -5965,7 +5965,7 @@ fig_pneumonia_rate = px.bar(
 
 st.plotly_chart(
     fig_pneumonia_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="pneumonia_death_rate_chart"
 )
@@ -6009,7 +6009,7 @@ st.subheader("Asthma Death Rate Summary")
 
 st.dataframe(
     asthma_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_asthma_rate = px.bar(
@@ -6026,7 +6026,7 @@ fig_asthma_rate = px.bar(
 
 st.plotly_chart(
     fig_asthma_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="asthma_death_rate_chart"
 )
@@ -6064,7 +6064,7 @@ st.subheader("COPD Death Rate Summary")
 
 st.dataframe(
     copd_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_copd_rate = px.bar(
@@ -6081,7 +6081,7 @@ fig_copd_rate = px.bar(
 
 st.plotly_chart(
     fig_copd_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="copd_death_rate_chart"
 )
@@ -6119,7 +6119,7 @@ st.subheader("Tobacco Death Rate Summary")
 
 st.dataframe(
     tobacco_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_tobacco_rate = px.bar(
@@ -6136,7 +6136,7 @@ fig_tobacco_rate = px.bar(
 
 st.plotly_chart(
     fig_tobacco_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="tobacco_death_rate_chart"
 )
@@ -6175,7 +6175,7 @@ st.subheader("Cardiovascular Death Rate Summary")
 
 st.dataframe(
     cardio_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_cardio_rate = px.bar(
@@ -6192,7 +6192,7 @@ fig_cardio_rate = px.bar(
 
 st.plotly_chart(
     fig_cardio_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="cardiovascular_death_rate_chart"
 )
@@ -6231,7 +6231,7 @@ st.subheader("Kidney Disease Death Rate Summary")
 
 st.dataframe(
     renal_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_renal_rate = px.bar(
@@ -6248,7 +6248,7 @@ fig_renal_rate = px.bar(
 
 st.plotly_chart(
     fig_renal_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="renal_death_rate_chart"
 )
@@ -6286,7 +6286,7 @@ st.subheader("Other Disease Death Rate Summary")
 
 st.dataframe(
     other_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_other_rate = px.bar(
@@ -6303,7 +6303,7 @@ fig_other_rate = px.bar(
 
 st.plotly_chart(
     fig_other_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="other_disease_death_rate_chart"
 )
@@ -6343,7 +6343,7 @@ st.subheader("ICU Death Rate Summary")
 
 st.dataframe(
     icu_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_icu_rate = px.bar(
@@ -6360,7 +6360,7 @@ fig_icu_rate = px.bar(
 
 st.plotly_chart(
     fig_icu_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="icu_death_rate_chart"
 )
@@ -6386,7 +6386,7 @@ st.subheader("Medical Unit Death Rate Summary")
 
 st.dataframe(
     medical_unit_death_rate.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_medical_unit_rate = px.bar(
@@ -6404,7 +6404,7 @@ fig_medical_unit_rate = px.bar(
 
 st.plotly_chart(
     fig_medical_unit_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="medical_unit_death_rate_chart"
 )
@@ -6439,7 +6439,7 @@ st.subheader("Age Group Survival Status Summary")
 
 st.dataframe(
     age_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_age_survival = px.bar(
@@ -6457,7 +6457,7 @@ fig_age_survival.update_traces(
 
 st.plotly_chart(
     fig_age_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="age_survival_rate_chart"
 )
@@ -6500,7 +6500,7 @@ st.success("Age group survival status analysis completed!")
 
 # st.dataframe(
 #     gender_survival_summary.round(2),
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_gender_survival = px.bar(
@@ -6518,7 +6518,7 @@ st.success("Age group survival status analysis completed!")
 
 # st.plotly_chart(
 #     fig_gender_survival,
-#     use_container_width=True
+#     width="stretch"
 # ,
 #     key="gender_survival_rate_chart"
 # )
@@ -6567,7 +6567,7 @@ st.subheader("Gender Survival Status Summary")
 
 st.dataframe(
     gender_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_gender_survival = px.bar(
@@ -6585,7 +6585,7 @@ fig_gender_survival.update_traces(
 
 st.plotly_chart(
     fig_gender_survival,
-    use_container_width=True,
+    width="stretch",
     key="gender_survival_rate_chart"
 )
 
@@ -6641,7 +6641,7 @@ st.subheader("Patient Type Survival Status Summary")
 
 st.dataframe(
     patient_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_patient_survival = px.bar(
@@ -6659,7 +6659,7 @@ fig_patient_survival.update_traces(
 
 st.plotly_chart(
     fig_patient_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="patient_type_survival_rate_chart"
 )
@@ -6715,7 +6715,7 @@ st.subheader("Diabetes Survival Status Summary")
 
 st.dataframe(
     diabetes_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_diabetes_survival = px.bar(
@@ -6733,7 +6733,7 @@ fig_diabetes_survival.update_traces(
 
 st.plotly_chart(
     fig_diabetes_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="diabetes_survival_rate_chart"
 )
@@ -6788,7 +6788,7 @@ st.subheader("Hypertension Survival Status Summary")
 
 st.dataframe(
     hypertension_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_hypertension_survival = px.bar(
@@ -6806,7 +6806,7 @@ fig_hypertension_survival.update_traces(
 
 st.plotly_chart(
     fig_hypertension_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="hypertension_survival_rate_chart"
 )
@@ -6860,7 +6860,7 @@ st.subheader("Obesity Survival Status Summary")
 
 st.dataframe(
     obesity_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_obesity_survival = px.bar(
@@ -6878,7 +6878,7 @@ fig_obesity_survival.update_traces(
 
 st.plotly_chart(
     fig_obesity_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="obesity_survival_rate_chart"
 )
@@ -6933,7 +6933,7 @@ st.subheader("Pneumonia Survival Status Summary")
 
 st.dataframe(
     pneumonia_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_pneumonia_survival = px.bar(
@@ -6951,7 +6951,7 @@ fig_pneumonia_survival.update_traces(
 
 st.plotly_chart(
     fig_pneumonia_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="pneumonia_survival_rate_chart"
 )
@@ -7006,7 +7006,7 @@ st.subheader("Asthma Survival Status Summary")
 
 st.dataframe(
     asthma_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_asthma_survival = px.bar(
@@ -7024,7 +7024,7 @@ fig_asthma_survival.update_traces(
 
 st.plotly_chart(
     fig_asthma_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="asthma_survival_rate_chart"
 )
@@ -7079,7 +7079,7 @@ st.subheader("COPD Survival Status Summary")
 
 st.dataframe(
     copd_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_copd_survival = px.bar(
@@ -7097,7 +7097,7 @@ fig_copd_survival.update_traces(
 
 st.plotly_chart(
     fig_copd_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="copd_survival_rate_chart"
 )
@@ -7155,7 +7155,7 @@ st.subheader("Tobacco Survival Status Summary")
 
 st.dataframe(
     tobacco_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_tobacco_survival = px.bar(
@@ -7173,7 +7173,7 @@ fig_tobacco_survival.update_traces(
 
 st.plotly_chart(
     fig_tobacco_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="tobacco_survival_rate_chart_150"
 )
@@ -7228,7 +7228,7 @@ st.subheader("Tobacco Survival Status Summary")
 
 st.dataframe(
     tobacco_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_tobacco_survival = px.bar(
@@ -7246,7 +7246,7 @@ fig_tobacco_survival.update_traces(
 
 st.plotly_chart(
     fig_tobacco_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="tobacco_survival_rate_chart"
 )
@@ -7301,7 +7301,7 @@ st.subheader("Cardiovascular Survival Status Summary")
 
 st.dataframe(
     cardio_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_cardio_survival = px.bar(
@@ -7319,7 +7319,7 @@ fig_cardio_survival.update_traces(
 
 st.plotly_chart(
     fig_cardio_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="cardiovascular_survival_rate_chart"
 )
@@ -7374,7 +7374,7 @@ st.subheader("Kidney Disease Survival Status Summary")
 
 st.dataframe(
     renal_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_renal_survival = px.bar(
@@ -7392,7 +7392,7 @@ fig_renal_survival.update_traces(
 
 st.plotly_chart(
     fig_renal_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="renal_survival_rate_chart"
 )
@@ -7447,7 +7447,7 @@ st.subheader("Other Disease Survival Status Summary")
 
 st.dataframe(
     other_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_other_survival = px.bar(
@@ -7465,7 +7465,7 @@ fig_other_survival.update_traces(
 
 st.plotly_chart(
     fig_other_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="other_disease_survival_rate_chart_153"
 )
@@ -7520,7 +7520,7 @@ st.subheader("ICU Survival Status Summary")
 
 st.dataframe(
     icu_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_icu_survival = px.bar(
@@ -7538,7 +7538,7 @@ fig_icu_survival.update_traces(
 
 st.plotly_chart(
     fig_icu_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="icu_survival_rate_chart_154"
 )
@@ -7579,7 +7579,7 @@ st.subheader("Medical Unit Survival Status Summary")
 
 st.dataframe(
     medical_survival_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_medical_survival = px.bar(
@@ -7597,7 +7597,7 @@ fig_medical_survival.update_traces(
 
 st.plotly_chart(
     fig_medical_survival,
-    use_container_width=True
+    width="stretch"
 ,
     key="medical_unit_survival_rate_chart_155"
 )
@@ -7677,7 +7677,7 @@ st.subheader("Patient Outcome Table")
 
 st.dataframe(
     outcome_summary.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_outcome = px.pie(
@@ -7690,7 +7690,7 @@ fig_outcome = px.pie(
 
 st.plotly_chart(
     fig_outcome,
-    use_container_width=True
+    width="stretch"
 ,
     key="overall_patient_outcome_chart_156"
 )
@@ -7743,7 +7743,7 @@ st.subheader("Health Conditions Table")
 
 st.dataframe(
     health_summary_df,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_health_summary = px.bar(
@@ -7760,7 +7760,7 @@ fig_health_summary = px.bar(
 
 st.plotly_chart(
     fig_health_summary,
-    use_container_width=True
+    width="stretch"
 ,
     key="health_conditions_summary_chart_157"
 )
@@ -7820,7 +7820,7 @@ st.subheader("Health Conditions Percentage Table")
 
 st.dataframe(
     health_percentage_df,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_health_percentage = px.bar(
@@ -7837,7 +7837,7 @@ fig_health_percentage = px.bar(
 
 st.plotly_chart(
     fig_health_percentage,
-    use_container_width=True
+    width="stretch"
 ,
     key="health_percentage_chart_158"
 )
@@ -7889,7 +7889,7 @@ st.subheader("Top 5 Health Conditions")
 
 st.dataframe(
     top_5_conditions,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_top_conditions = px.bar(
@@ -7906,7 +7906,7 @@ fig_top_conditions.update_traces(
 
 st.plotly_chart(
     fig_top_conditions,
-    use_container_width=True
+    width="stretch"
 ,
     key="top_5_health_conditions_chart_159"
 )
@@ -7965,7 +7965,7 @@ st.subheader("Top 5 Conditions in Death-Recorded Records")
 
 st.dataframe(
     top_5_death_conditions,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_top_death_conditions = px.bar(
@@ -7982,7 +7982,7 @@ fig_top_death_conditions.update_traces(
 
 st.plotly_chart(
     fig_top_death_conditions,
-    use_container_width=True
+    width="stretch"
 ,
     key="top_5_death_conditions_chart_160"
 )
@@ -8051,7 +8051,7 @@ st.subheader("Top 5 Conditions in No-Death-Recorded Records")
 
 st.dataframe(
     top_5_no_death_conditions,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_top_no_death = px.bar(
@@ -8068,7 +8068,7 @@ fig_top_no_death.update_traces(
 
 st.plotly_chart(
     fig_top_no_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="top_5_no_death_conditions_chart_161"
 )
@@ -8146,7 +8146,7 @@ st.subheader("Health Conditions Death Rate Table")
 
 st.dataframe(
     health_death_rate_df,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_health_death_rate = px.bar(
@@ -8164,7 +8164,7 @@ fig_health_death_rate.update_traces(
 
 st.plotly_chart(
     fig_health_death_rate,
-    use_container_width=True
+    width="stretch"
 ,
     key="health_conditions_death_rate_chart_162"
 )
@@ -8242,7 +8242,7 @@ st.subheader("Death Rate Comparison Table")
 
 st.dataframe(
     comparison_df,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_condition_comparison = px.bar(
@@ -8262,7 +8262,7 @@ fig_condition_comparison.update_traces(
 
 st.plotly_chart(
     fig_condition_comparison,
-    use_container_width=True
+    width="stretch"
 ,
     key="health_condition_comparison_chart_163"
 )
@@ -8300,7 +8300,7 @@ st.subheader("Top 5 Medical Units Table")
 
 st.dataframe(
     top_5_medical_death,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_top_medical_death = px.bar(
@@ -8317,7 +8317,7 @@ fig_top_medical_death.update_traces(
 
 st.plotly_chart(
     fig_top_medical_death,
-    use_container_width=True
+    width="stretch"
 ,
     key="top_5_medical_death_chart_164"
 )
@@ -8362,7 +8362,7 @@ if "Death Recorded" in medical_unit_rates.columns:
 
     st.dataframe(
         top_5_medical_rates.round(2),
-        use_container_width=True
+        width="stretch"
     )
 
     fig_top_medical_rates = px.bar(
@@ -8380,7 +8380,7 @@ if "Death Recorded" in medical_unit_rates.columns:
 
     st.plotly_chart(
         fig_top_medical_rates,
-        use_container_width=True
+        width="stretch"
     ,
         key="top_5_medical_death_rate_chart_165"
     )
@@ -8441,7 +8441,7 @@ st.subheader("Age Group Health Conditions Table")
 
 st.dataframe(
     age_health_df,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_age_health = px.bar(
@@ -8455,7 +8455,7 @@ fig_age_health = px.bar(
 
 st.plotly_chart(
     fig_age_health,
-    use_container_width=True
+    width="stretch"
 ,
     key="age_group_health_conditions_chart_166"
 )
@@ -8509,7 +8509,7 @@ st.success(
 
 # st.dataframe(
 #     gender_health_df,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_gender_health = px.bar(
@@ -8523,7 +8523,7 @@ st.success(
 
 # st.plotly_chart(
 #     fig_gender_health,
-#     use_container_width=True
+#     width="stretch"
 # ,
 #     key="gender_health_conditions_chart_167"
 # )
@@ -8585,7 +8585,7 @@ st.subheader("Gender Health Conditions Table")
 
 st.dataframe(
     gender_health_df,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_gender_health = px.bar(
@@ -8599,7 +8599,7 @@ fig_gender_health = px.bar(
 
 st.plotly_chart(
     fig_gender_health,
-    use_container_width=True,
+    width="stretch",
     key="gender_health_conditions_chart_167"
 )
 
@@ -8661,7 +8661,7 @@ st.subheader("Patient Type Health Conditions Table")
 
 st.dataframe(
     patient_health_df,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_patient_health = px.bar(
@@ -8675,7 +8675,7 @@ fig_patient_health = px.bar(
 
 st.plotly_chart(
     fig_patient_health,
-    use_container_width=True
+    width="stretch"
 ,
     key="patient_type_health_conditions_chart_168"
 )
@@ -8719,7 +8719,7 @@ st.success(
 
 #     st.dataframe(
 #         age_gender_rate.round(2),
-#         use_container_width=True
+#         width="stretch"
 #     )
 
 #     fig_age_gender_rate = px.bar(
@@ -8739,7 +8739,7 @@ st.success(
 
 #     st.plotly_chart(
 #         fig_age_gender_rate,
-#         use_container_width=True
+#         width="stretch"
 #     ,
 #         key="age_gender_death_rate_chart_169"
 #     )
@@ -8800,7 +8800,7 @@ if "Death Recorded" in age_gender_data.columns:
 
     st.dataframe(
         age_gender_rate.round(2),
-        use_container_width=True
+        width="stretch"
     )
 
     fig_age_gender_rate = px.bar(
@@ -8820,7 +8820,7 @@ if "Death Recorded" in age_gender_data.columns:
 
     st.plotly_chart(
         fig_age_gender_rate,
-        use_container_width=True,
+        width="stretch",
         key="age_gender_death_rate_chart_169"
     )
 
@@ -8887,7 +8887,7 @@ if "Death Recorded" in age_patient_rate.columns:
 
     st.dataframe(
         age_patient_rate.round(2),
-        use_container_width=True
+        width="stretch"
     )
 
     fig_age_patient_rate = px.bar(
@@ -8907,7 +8907,7 @@ if "Death Recorded" in age_patient_rate.columns:
 
     st.plotly_chart(
         fig_age_patient_rate,
-        use_container_width=True
+        width="stretch"
     ,
         key="age_patient_type_death_rate_chart_170"
     )
@@ -8949,14 +8949,14 @@ st.info(
 
 # st.dataframe(
 #     age_gender_counts,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # st.subheader("Age Group Gender Percentage (%)")
 
 # st.dataframe(
 #     age_gender_percentages.round(2),
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_age_gender_distribution = px.bar(
@@ -8974,7 +8974,7 @@ st.info(
 
 # st.plotly_chart(
 #     fig_age_gender_distribution,
-#     use_container_width=True
+#     width="stretch"
 # ,
 #     key="age_gender_distribution_chart_171"
 # )
@@ -9020,14 +9020,14 @@ st.subheader("Age Group Gender Count")
 
 st.dataframe(
     age_gender_counts,
-    use_container_width=True
+    width="stretch"
 )
 
 st.subheader("Age Group Gender Percentage (%)")
 
 st.dataframe(
     age_gender_percentages.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_age_gender_distribution = px.bar(
@@ -9045,7 +9045,7 @@ fig_age_gender_distribution = px.bar(
 
 st.plotly_chart(
     fig_age_gender_distribution,
-    use_container_width=True,
+    width="stretch",
     key="age_gender_distribution_chart_171"
 )
 
@@ -9095,14 +9095,14 @@ st.success(
 
 # st.dataframe(
 #     age_patient_counts,
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # st.subheader("Age Group Patient Type Percentage (%)")
 
 # st.dataframe(
 #     age_patient_percentages.round(2),
-#     use_container_width=True
+#     width="stretch"
 # )
 
 # fig_age_patient_distribution = px.bar(
@@ -9120,7 +9120,7 @@ st.success(
 
 # st.plotly_chart(
 #     fig_age_patient_distribution,
-#     use_container_width=True
+#     width="stretch"
 #     key="age_patient_distribution_chart_172"
 # )
 
@@ -9167,14 +9167,14 @@ st.subheader("Age Group Patient Type Count")
 
 st.dataframe(
     age_patient_counts,
-    use_container_width=True
+    width="stretch"
 )
 
 st.subheader("Age Group Patient Type Percentage (%)")
 
 st.dataframe(
     age_patient_percentages.round(2),
-    use_container_width=True
+    width="stretch"
 )
 
 fig_age_patient_distribution = px.bar(
@@ -9192,7 +9192,7 @@ fig_age_patient_distribution = px.bar(
 
 st.plotly_chart(
     fig_age_patient_distribution,
-    use_container_width=True,
+    width="stretch",
     key="age_patient_distribution_chart_172"
 )
 
@@ -9246,7 +9246,7 @@ if not monthly_data.empty:
         monthly_summary[
             ["Death Month", "Death Recorded"]
         ],
-        use_container_width=True
+        width="stretch"
     )
 
     fig_monthly_death = px.bar(
@@ -9263,7 +9263,7 @@ if not monthly_data.empty:
 
     st.plotly_chart(
         fig_monthly_death,
-        use_container_width=True
+        width="stretch"
     ,
         key="monthly_death_chart_173"
     )
@@ -9321,7 +9321,7 @@ if not quarterly_data.empty:
 
     st.dataframe(
         quarterly_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_quarterly_death = px.bar(
@@ -9338,7 +9338,7 @@ if not quarterly_data.empty:
 
     st.plotly_chart(
         fig_quarterly_death,
-        use_container_width=True
+        width="stretch"
     ,
         key="quarterly_death_chart_174"
     )
@@ -9396,7 +9396,7 @@ if not yearly_data.empty:
 
     st.dataframe(
         yearly_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_yearly_death = px.bar(
@@ -9413,7 +9413,7 @@ if not yearly_data.empty:
 
     st.plotly_chart(
         fig_yearly_death,
-        use_container_width=True
+        width="stretch"
     ,
         key="yearly_death_chart_175"
     )
@@ -9467,7 +9467,7 @@ st.info(
 
 #     st.dataframe(
 #         yearly_gender_summary,
-#         use_container_width=True
+#         width="stretch"
 #     )
 
 #     fig_yearly_gender = px.bar(
@@ -9487,7 +9487,7 @@ st.info(
 
 #     st.plotly_chart(
 #         fig_yearly_gender,
-#         use_container_width=True
+#         width="stretch"
 #     ,
 #         key="yearly_gender_death_chart_176"
 #     )
@@ -9558,7 +9558,7 @@ if not yearly_gender_data.empty:
 
     st.dataframe(
         yearly_gender_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     # Create Bar Chart
@@ -9576,7 +9576,7 @@ if not yearly_gender_data.empty:
 
     st.plotly_chart(
         fig_yearly_gender,
-        use_container_width=True,
+        width="stretch",
         key="yearly_gender_death_chart_176"
     )
 
@@ -9638,7 +9638,7 @@ if not yearly_patient_data.empty:
 
     st.dataframe(
         yearly_patient_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_yearly_patient = px.bar(
@@ -9658,7 +9658,7 @@ if not yearly_patient_data.empty:
 
     st.plotly_chart(
         fig_yearly_patient,
-        use_container_width=True
+        width="stretch"
     ,
         key="yearly_patient_type_death_chart_177"
     )
@@ -9713,7 +9713,7 @@ if not yearly_age_data.empty:
 
     st.dataframe(
         yearly_age_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     age_columns = [
@@ -9735,7 +9735,7 @@ if not yearly_age_data.empty:
 
     st.plotly_chart(
         fig_yearly_age,
-        use_container_width=True
+        width="stretch"
     ,
         key="yearly_age_group_death_chart_178"
     )
@@ -9802,7 +9802,7 @@ st.info(
 #         monthly_gender_summary.drop(
 #             columns=["Month Number"]
 #         ),
-#         use_container_width=True
+#         width="stretch"
 #     )
 
 #     gender_columns = [
@@ -9824,7 +9824,7 @@ st.info(
 
 #     st.plotly_chart(
 #         fig_monthly_gender,
-#         use_container_width=True
+#         width="stretch"
 #     ,
 #         key="monthly_gender_death_chart_179"
 #     )
@@ -9906,7 +9906,7 @@ if not monthly_gender_data.empty:
         monthly_gender_summary.drop(
             columns=["Month Number"]
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     # Create Bar Chart
@@ -9924,7 +9924,7 @@ if not monthly_gender_data.empty:
 
     st.plotly_chart(
         fig_monthly_gender,
-        use_container_width=True,
+        width="stretch",
         key="monthly_gender_death_chart_179"
     )
 
@@ -10001,7 +10001,7 @@ if not monthly_patient_data.empty:
         monthly_patient_summary.drop(
             columns=["Month Number"]
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     patient_type_columns = [
@@ -10023,7 +10023,7 @@ if not monthly_patient_data.empty:
 
     st.plotly_chart(
         fig_monthly_patient,
-        use_container_width=True
+        width="stretch"
     ,
         key="monthly_patient_type_death_chart_180"
     )
@@ -10092,7 +10092,7 @@ if not monthly_age_data.empty:
         monthly_age_summary.drop(
             columns=["Month Number"]
         ),
-        use_container_width=True
+        width="stretch"
     )
 
     age_columns = [
@@ -10114,7 +10114,7 @@ if not monthly_age_data.empty:
 
     st.plotly_chart(
         fig_monthly_age,
-        use_container_width=True
+        width="stretch"
     ,
         key="monthly_age_group_death_chart_181"
     )
@@ -10175,7 +10175,7 @@ if not monthly_trend_data.empty:
 
     st.dataframe(
         monthly_trend_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_monthly_trend = px.line(
@@ -10192,7 +10192,7 @@ if not monthly_trend_data.empty:
 
     st.plotly_chart(
         fig_monthly_trend,
-        use_container_width=True
+        width="stretch"
     ,
         key="monthly_death_trend_chart_182"
     )
@@ -10251,7 +10251,7 @@ if not weekly_data.empty:
 
     st.dataframe(
         weekly_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_weekly_trend = px.line(
@@ -10268,7 +10268,7 @@ if not weekly_data.empty:
 
     st.plotly_chart(
         fig_weekly_trend,
-        use_container_width=True
+        width="stretch"
     ,
         key="weekly_death_trend_chart_183"
     )
@@ -10335,7 +10335,7 @@ if not monthly_patient_records.empty:
 
     st.dataframe(
         monthly_records_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_monthly_records = px.bar(
@@ -10352,7 +10352,7 @@ if not monthly_patient_records.empty:
 
     st.plotly_chart(
         fig_monthly_records,
-        use_container_width=True
+        width="stretch"
     ,
         key="monthly_patient_records_chart_184"
     )
@@ -10421,7 +10421,7 @@ if not monthly_percentage_data.empty:
 
     st.dataframe(
         monthly_percentage_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_monthly_percentage = px.bar(
@@ -10439,7 +10439,7 @@ if not monthly_percentage_data.empty:
 
     st.plotly_chart(
         fig_monthly_percentage,
-        use_container_width=True
+        width="stretch"
     ,
         key="monthly_death_percentage_chart_185"
     )
@@ -10511,7 +10511,7 @@ if not weekday_data.empty:
 
     st.dataframe(
         weekday_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_weekday = px.bar(
@@ -10528,7 +10528,7 @@ if not weekday_data.empty:
 
     st.plotly_chart(
         fig_weekday,
-        use_container_width=True
+        width="stretch"
     ,
         key="weekday_death_chart_186"
     )
@@ -10598,7 +10598,7 @@ if not month_data.empty:
 
     st.dataframe(
         month_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_month_analysis = px.bar(
@@ -10615,7 +10615,7 @@ if not month_data.empty:
 
     st.plotly_chart(
         fig_month_analysis,
-        use_container_width=True
+        width="stretch"
     ,
         key="month_of_year_death_chart_187"
     )
@@ -10678,7 +10678,7 @@ if not quarter_data.empty:
 
     st.dataframe(
         quarter_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_quarter_analysis = px.bar(
@@ -10693,7 +10693,7 @@ if not quarter_data.empty:
 
     st.plotly_chart(
         fig_quarter_analysis,
-        use_container_width=True
+        width="stretch"
     ,
         key="year_quarter_death_chart_188"
     )
@@ -10761,7 +10761,7 @@ if not report_189.empty:
 
     st.dataframe(
         monthly_report_189,
-        use_container_width=True
+        width="stretch"
     )
 
     csv_report_189 = (
@@ -10834,7 +10834,7 @@ if not yearly_report_data.empty:
 
     st.dataframe(
         yearly_summary,
-        use_container_width=True
+        width="stretch"
     )
 
     yearly_csv = (
@@ -10911,7 +10911,7 @@ st.info(
 
 #     st.dataframe(
 #         death_records_report,
-#         use_container_width=True
+#         width="stretch"
 #     )
 
 #     death_records_csv = (
@@ -11004,7 +11004,7 @@ if not death_records_191.empty:
 
     st.dataframe(
         death_records_report,
-        use_container_width=True
+        width="stretch"
     )
 
     # Convert Report into CSV
@@ -11078,7 +11078,7 @@ st.info(
 
 #     st.dataframe(
 #         gender_summary_192,
-#         use_container_width=True
+#         width="stretch"
 #     )
 
 #     fig_gender_192 = px.bar(
@@ -11092,7 +11092,7 @@ st.info(
 
 #     st.plotly_chart(
 #         fig_gender_192,
-#         use_container_width=True
+#         width="stretch"
 #     ,
 #         key="gender_death_report_chart_192"
 #     )
@@ -11174,7 +11174,7 @@ if not gender_death_192.empty:
 
         st.dataframe(
             gender_summary_192,
-            use_container_width=True
+            width="stretch"
         )
 
         # Create Bar Chart
@@ -11189,7 +11189,7 @@ if not gender_death_192.empty:
 
         st.plotly_chart(
             fig_gender_192,
-            use_container_width=True,
+            width="stretch",
             key="gender_death_report_chart_192"
         )
 
@@ -11272,7 +11272,7 @@ if not age_death_193.empty:
 
     st.dataframe(
         age_summary_193,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_age_193 = px.bar(
@@ -11285,7 +11285,7 @@ if not age_death_193.empty:
 
     st.plotly_chart(
         fig_age_193,
-        use_container_width=True
+        width="stretch"
     ,
         key="age_group_death_report_chart_193"
     )
@@ -11361,7 +11361,7 @@ if not patient_death_194.empty:
 
     st.dataframe(
         patient_summary_194,
-        use_container_width=True
+        width="stretch"
     )
 
     fig_patient_194 = px.bar(
@@ -11375,7 +11375,7 @@ if not patient_death_194.empty:
 
     st.plotly_chart(
         fig_patient_194,
-        use_container_width=True
+        width="stretch"
     ,
         key="patient_type_death_report_chart_194"
     )
@@ -11471,7 +11471,7 @@ st.subheader("Health Conditions Death Summary")
 
 st.dataframe(
     health_summary_195,
-    use_container_width=True
+    width="stretch"
 )
 
 fig_health_195 = px.bar(
@@ -11488,7 +11488,7 @@ fig_health_195 = px.bar(
 
 st.plotly_chart(
     fig_health_195,
-    use_container_width=True
+    width="stretch"
 ,
     key="health_condition_death_report_chart_195"
 )
@@ -11541,7 +11541,7 @@ if "filtered_df" in locals() and not filtered_df.empty:
 
     st.dataframe(
         filtered_df.head(10),
-        use_container_width=True
+        width="stretch"
     )
 
     filtered_csv_196 = (
@@ -11602,7 +11602,7 @@ if not df.empty:
 
     st.dataframe(
         df.head(10),
-        use_container_width=True
+        width="stretch"
     )
 
     complete_csv_197 = (
@@ -11672,7 +11672,7 @@ st.subheader("Available Download Reports")
 
 st.dataframe(
     export_summary_198,
-    use_container_width=True
+    width="stretch"
 ,
     hide_index=True
 )
@@ -11742,7 +11742,7 @@ project_info_199 = pd.DataFrame(
 
 st.dataframe(
     project_info_199,
-    use_container_width=True
+    width="stretch"
 ,
     hide_index=True
 )
