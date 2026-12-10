@@ -3,3 +3,5 @@ streamlit>=1.30
 plotly>=5.18
 numpy>=1.26
 matplotlib>=3.8
+fastapi
+uvicorn[standard]
