@@ -317,6 +317,37 @@
 # =====================================================
 
 import streamlit as st
+import requests
+
+# =====================================================
+# STEP 205: Connect Cloudflare FastAPI
+# =====================================================
+
+API_URL = "https://withered-breeze-e62e.covid-analytics-tkk.workers.dev"
+
+
+# =====================================================
+# STEP 206: Check FastAPI Connection
+# =====================================================
+
+def check_api_connection():
+
+    try:
+        response = requests.get(
+            f"{API_URL}/health",
+            timeout=10
+        )
+
+        if response.status_code == 200:
+            return True
+
+        return False
+
+    except requests.RequestException:
+        return False
+    
+    
+
 
 
 # =====================================================
@@ -329,6 +360,24 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded"
 )
+
+
+
+
+
+# =====================================================
+# STEP 207: Display API Connection Status
+# =====================================================
+
+if check_api_connection():
+
+    st.sidebar.success("FastAPI Connected Successfully!")
+
+else:
+
+    st.sidebar.error("FastAPI Connection Failed!")
+
+
 
 
 # =====================================================
