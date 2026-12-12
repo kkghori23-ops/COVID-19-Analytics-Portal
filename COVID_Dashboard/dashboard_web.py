@@ -132,12 +132,31 @@ if selected_section == "Overview":
 
     st.divider()
 
+    # STEP: Overview Section Description
+
+    st.markdown("""
+    ### Welcome to the COVID-19 Analytics Portal
+
+    This section provides an overview of COVID-19 patient data
+    through statistical summaries and key performance indicators.
+
+    Explore total patients, gender distribution, hospitalization
+    records, and recorded deaths.
+
+    The dashboard helps users understand patient statistics
+    and discover important insights through interactive visualizations.
+    """)
+
+    st.info(
+        "Use the Dashboard Section menu to explore detailed data analysis."
+    )
+
+    st.divider()
 
 
 
 
-
-# Step 4: Load COVID-19 Dataset
+# Step 5: Load COVID-19 Dataset
 
 from pathlib import Path
 
@@ -196,7 +215,7 @@ try:
 
 except FileNotFoundError:
     st.error("Dataset file not found. Please check the file path.")
-
+    st.stop()
     
     
 # Code Explanation
@@ -522,10 +541,18 @@ if selected_section == "Age Analysis":
 
     st.header("Age Analysis")
 
-    st.write(
-        "Explore the age distribution of COVID-19 patients "
-        "through charts and statistical analysis."
-    )
+    st.markdown("""
+    ### Understanding COVID-19 Patient Age Distribution
+
+    This section explores the age distribution of COVID-19 patients
+    and identifies the age groups represented in the dataset.
+
+    Analyze patient demographics through interactive charts
+    and discover patterns across different age categories.
+
+    The analysis helps understand how COVID-19 cases are
+    distributed among different age groups.
+    """)
 
     # Step 15: Age Distribution Histogram
 
@@ -642,6 +669,27 @@ if selected_section == "Gender Analysis":
     st.divider()
 
     st.header("Gender Analysis")
+
+    st.header("Gender Analysis")
+
+    # Gender Analysis Section Description
+
+    st.markdown("""
+    ### Understanding COVID-19 Patient Gender Distribution
+
+    This section examines the distribution of COVID-19 patients
+    by gender, including male and female patient records.
+
+    Explore gender-based patient statistics through interactive
+    visualizations and compare the number of male and female patients.
+
+    This analysis provides insights into the gender composition
+    of the COVID-19 dataset.
+    """)
+
+    st.divider()
+
+    # Count Male and Female Patients
 
     # Count Male and Female Patients
     gender_counts = df["SEX"].value_counts()
@@ -1003,6 +1051,7 @@ if selected_section == "Death Analysis":
     # - barmode="group" bars ko side-by-side dikhata hai.
 
 
+# *******
 
 # Health Conditions Navigation
 
