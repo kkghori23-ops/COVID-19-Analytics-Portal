@@ -347,7 +347,25 @@ def check_api_connection():
         return False
     
     
+# =====================================================
+# STEP 208: Get COVID-19 Statistics from FastAPI
+# =====================================================
 
+def get_covid_statistics():
+
+    try:
+        response = requests.get(
+            f"{API_URL}/statistics",
+            timeout=10
+        )
+
+        if response.status_code == 200:
+            return response.json()
+
+        return None
+
+    except requests.RequestException:
+        return None
 
 
 # =====================================================
@@ -378,6 +396,48 @@ else:
     st.sidebar.error("FastAPI Connection Failed!")
 
 
+
+
+# =====================================================
+# STEP 209: Fetch COVID-19 Statistics
+# =====================================================
+
+covid_stats = get_covid_statistics()
+
+if covid_stats is not None:
+
+    st.sidebar.success("Statistics API Connected!")
+
+    st.sidebar.subheader("COVID-19 API Statistics")
+
+    st.sidebar.write(
+        "Total Patients:",
+        covid_stats["total_patients"]
+    )
+
+    st.sidebar.write(
+        "Female Patients:",
+        covid_stats["female_patients"]
+    )
+
+    st.sidebar.write(
+        "Male Patients:",
+        covid_stats["male_patients"]
+    )
+
+    st.sidebar.write(
+        "Hospitalized:",
+        covid_stats["hospitalized_patients"]
+    )
+
+    st.sidebar.write(
+        "Deaths Recorded:",
+        covid_stats["death_recorded"]
+    )
+
+else:
+
+    st.sidebar.warning("Statistics API Unavailable!")
 
 
 # =====================================================
@@ -610,16 +670,27 @@ if selected_page == "About":
     )
 
 
-# =====================================================
-# STEP 202.10: Create Website Footer
-# =====================================================
+# # =====================================================
+# # STEP 202.10: Create Website Footer
+# # =====================================================
 
-st.markdown("---")
+# st.markdown("---")
 
-st.caption(
-    "COVID-19 Analytics Project | TARIQ KK | 2026"
-)
+# st.caption(
+#     "COVID-19 Analytics Project | TARIQ KK | 2026"
+# )
 
-st.caption(
-    "Developed using Python and Streamlit"
+# st.caption(
+#     "Developed using Python and Streamlit"
+# )
+
+st.markdown(
+    """
+    <div class="footer">
+        <b>COVID-19 Analytics Project | TARIQ KK | 2026</b>
+        <br>
+        <b>Developed using Python and Streamlit</b>
+    </div>
+    """,
+    unsafe_allow_html=True
 )
