@@ -1,58 +1,209 @@
-# COVID-19 EDA Project (Beginner to Advanced)
+# 🦠 COVID-19 Analytics Portal
 
-## Project files
-- `app.py` — complete Streamlit dashboard code with numbered steps and comments.
-- `requirements.txt` — Python libraries required for the project.
-- `data/covid_original.csv` — created automatically from the public dataset the first time the app runs.
-- `data/covid_working.csv` — a separate copy used for cleaning and analysis.
+An interactive COVID-19 data analytics platform built using Python, Streamlit, FastAPI, and Machine Learning.
 
-## Step 1: Install Python
-Install Python 3.10 or newer. During Windows installation, tick **Add Python to PATH**.
+## 🌐 Live Project
 
-## Step 2: Open the project folder
-Open this folder in VS Code. Open Terminal > New Terminal.
+- **Live Dashboard:** [COVID-19 Analytics Portal](https://covid-19-analytics-app-tkkghori.streamlit.app/)
+- **FastAPI Backend:** [COVID-19 Analytics API](https://withered-breeze-e62e.covid-analytics-tkk.workers.dev/)
+- **API Documentation:** [Swagger UI](https://withered-breeze-e62e.covid-analytics-tkk.workers.dev/docs)
 
-## Step 3: Install the libraries
-Run:
-```bash
-python -m pip install -r requirements.txt
+---
+
+## 📌 Project Overview
+
+The COVID-19 Analytics Portal is a data analytics project designed to explore COVID-19 patient records, analyze medical conditions, visualize health statistics, and demonstrate machine learning classification.
+
+The platform provides an interactive dashboard where users can explore patient statistics and analytical insights.
+
+## 🎯 Project Objectives
+
+- Analyze COVID-19 patient data.
+- Explore patient demographics and medical conditions.
+- Visualize COVID-19 statistics using interactive charts.
+- Examine relationships between patient characteristics and recorded deaths.
+- Demonstrate machine learning classification.
+- Connect a Streamlit dashboard with a FastAPI backend.
+
+## 📊 Dataset Information
+
+**Dataset Name:** COVID-19 Dataset  
+**Dataset Author:** Meir Nizri  
+**Source:** Kaggle
+
+[View COVID-19 Dataset on Kaggle](https://www.kaggle.com/datasets/meirnizri/covid19-dataset)
+
+The dataset contains information about COVID-19 patients, including symptoms, medical history, and patient status.
+
+### Dataset Processing
+
+- Removed duplicate records.
+- Handled missing and invalid values.
+- Cleaned relevant columns.
+- Prepared data for exploratory data analysis.
+- Created additional analytical features.
+
+**Cleaned Dataset Records:** 236,526
+
+## 🚀 Dashboard Features
+
+### 1. Home Page
+- Project introduction.
+- Platform overview.
+- Navigation to other sections.
+
+### 2. Dashboard
+- Total patients.
+- Male and female patients.
+- Hospitalized patients.
+- Outpatients.
+- Recorded deaths.
+- Interactive data visualizations.
+
+### 3. Exploratory Data Analysis (EDA)
+- Age-related analysis.
+- Gender analysis.
+- Patient-type analysis.
+- Medical conditions analysis.
+- ICU and pneumonia analysis.
+
+### 4. Machine Learning
+- COVID-19 death classification experiment.
+- Model performance evaluation.
+- Classification report.
+- Confusion matrix.
+
+### 5. FastAPI Integration
+The dashboard connects with a FastAPI backend deployed on Cloudflare Workers.
+
+Available API endpoints:
+
+| Endpoint | Description |
+|---|---|
+| `/` | API welcome message |
+| `/health` | API health check |
+| `/statistics` | COVID-19 summary statistics |
+| `/docs` | Interactive API documentation |
+
+## 🤖 Machine Learning Results
+
+The saved model evaluation results include:
+
+| Metric | Score |
+|---|---:|
+| Accuracy | 75.32% |
+| Precision | 62.53% |
+| Recall | 62.38% |
+| F1 Score | 62.45% |
+
+These results represent an experimental classification project and are not intended for medical diagnosis or clinical decision-making.
+
+## 🛠️ Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Plotly
+- Streamlit
+- FastAPI
+- Scikit-learn
+- Cloudflare Workers
+- Git and GitHub
+
+## 📁 Project Structure
+
+```text
+COVID_EDA_Project/
+│
+├── COVID_Dashboard/
+│   ├── website.py
+│   ├── dashboard.py
+│   ├── dashboard_web.py
+│   └── dashboard_backup.py
+│
+├── cloudflare-api/
+│   └── withered-breeze-e62e/
+│       ├── src/
+│       │   └── entry.py
+│       └── wrangler.jsonc
+│
+├── data/
+│   ├── covid19.csv
+│   └── covid19_cleaned_copy.csv
+│
+├── Machine_Learning_Results/
+│   ├── classification_report.csv
+│   ├── covid_death_model.pkl
+│   ├── covid_predictions.csv
+│   ├── covid_scaler.pkl
+│   └── ml_model_results.csv
+│
+├── notebooks/
+├── reports/
+├── docs/
+├── scripts/
+│
+├── app.py
+├── main.py
+├── requirements.txt
+└── README.md
 ```
 
-## Step 4: Run the dashboard
-Run:
+## 💻 Installation and Setup
+
+### Step 1: Clone the Repository
+
 ```bash
-streamlit run app.py
+git clone https://github.com/kkghori23-ops/COVID-19-Analytics-Portal.git
 ```
-The dashboard should open in your browser. Keep the terminal running while using it.
 
-## Step 5: Understand the original and working files
-On the first run, the app downloads the Our World in Data COVID-19 CSV into `data/covid_original.csv`.
-It then copies that file to `data/covid_working.csv`. Cleaning is applied to the working copy only.
-Do not edit `covid_original.csv`.
+### Step 2: Open Project Folder
 
-## Step 6: If your teacher gives you a different CSV
-Copy the teacher's CSV into the `data` folder and name it `covid_original.csv`. Then stop and restart Streamlit.
-The code can recognize common column names, but the file must contain a country/location column and a date column.
-If your teacher's file uses different column names, update the `column_options` dictionary near Step 9 in `app.py`.
+```bash
+cd COVID-19-Analytics-Portal
+```
 
-## Important note about recoveries
-The Our World in Data dataset does not consistently provide a recovered-cases column. The dashboard checks whether a recovery column exists. If it does not, the dashboard clearly tells you that recoveries cannot be analyzed from that file. If your assignment dataset includes `recovered`, `total_recovered`, or `recoveries`, the dashboard will use it.
+### Step 3: Install Dependencies
 
-## What the project demonstrates
-1. Loading and understanding a CSV dataset.
-2. Checking rows, columns, data types and missing values.
-3. Creating an untouched original file and a working copy.
-4. Removing exact duplicate rows.
-5. Handling missing values in numeric analysis columns.
-6. Analyzing confirmed cases, deaths and recoveries when available.
-7. Creating interactive charts and country comparisons.
-8. Examining correlation without claiming causation.
-9. Writing data-driven insights.
-10. Building an interactive dashboard with Streamlit.
+```bash
+pip install -r requirements.txt
+```
 
-## Before submission
-- Run the app and check that it opens.
-- Keep `app.py`, `requirements.txt`, and the `data` folder together.
-- Include your teacher's dataset if required.
-- Take screenshots of the dashboard sections.
-- In your written report, mention the dataset source, date coverage, cleaning choices, five or more insights, and limitations.
+### Step 4: Open Dashboard Folder
+
+```bash
+cd COVID_Dashboard
+```
+
+### Step 5: Run Streamlit Application
+
+```bash
+streamlit run website.py
+```
+
+The application will open in your browser.
+
+## ☁️ Deployment
+
+The project uses:
+
+- **Streamlit Community Cloud** for dashboard hosting.
+- **Cloudflare Workers** for FastAPI backend deployment.
+- **GitHub** for source code management.
+
+## 👨‍💻 Developer
+
+**TARIQ KK**
+
+COVID-19 Analytics Project | 2026
+
+---
+
+## ⚠️ Disclaimer
+
+This project is developed for educational, analytical, and demonstration purposes only. Its machine learning results should not be used for medical diagnosis or treatment decisions.
+
+## ⭐ Acknowledgement
+
+Special thanks to Meir Nizri for providing the COVID-19 dataset on Kaggle.
